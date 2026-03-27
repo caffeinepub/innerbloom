@@ -1,0 +1,55 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --radius: 1rem;
+    /* Warm cream background #F6F2EA */
+    --background: 0.966 0.012 80;
+    --foreground: 0.22 0.025 295;
+    /* White cards */
+    --card: 1 0 0;
+    --card-foreground: 0.22 0.025 295;
+    --popover: 1 0 0;
+    --popover-foreground: 0.22 0.025 295;
+    /* Sage green primary #98B6A4 */
+    --primary: 0.7 0.05 162;
+    --primary-foreground: 1 0 0;
+    /* Lavender secondary #B9A7DD */
+    --secondary: 0.71 0.09 295;
+    --secondary-foreground: 1 0 0;
+    --muted: 0.95 0.008 80;
+    --muted-foreground: 0.48 0.018 295;
+    /* Peach accent #F1C1AE */
+    --accent: 0.82 0.08 50;
+    --accent-foreground: 0.22 0.025 295;
+    --destructive: 0.577 0.245 27.325;
+    --destructive-foreground: 0.985 0 0;
+    /* Border #E9E6DF */
+    --border: 0.93 0.01 80;
+    --input: 0.93 0.01 80;
+    --ring: 0.71 0.09 295;
+    --chart-1: 0.71 0.09 295;
+    --chart-2: 0.7 0.05 162;
+    --chart-3: 0.82 0.08 50;
+    --chart-4: 0.65 0.12 200;
+    --chart-5: 0.75 0.1 330;
+    --sidebar: 0.966 0.012 80;
+    --sidebar-foreground: 0.22 0.025 295;
+    --sidebar-primary: 0.7 0.05 162;
+    --sidebar-primary-foreground: 1 0 0;
+    --sidebar-accent: 0.95 0.008 80;
+    --sidebar-accent-foreground: 0.22 0.025 295;
+    --sidebar-border: 0.93 0.01 80;
+    --sidebar-ring: 0.71 0.09 295;
+  }
+
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: "Poppins", sans-serif;
+  }
+}
